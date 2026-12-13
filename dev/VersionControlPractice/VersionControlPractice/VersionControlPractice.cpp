@@ -6,6 +6,12 @@ int main()
     Crypt crypt; // create the obj
     crypt.DisplayMessage(); // display the message
 
+    // show the first menu option
+    std::cout << "1. Enter the Crypt\n";
+
+    // show the second menu option
+    std::cout << "2. Flee\n";
+
     std::cin.get(); // pause for a keypress before closing
     return 0;
 }
